@@ -14,4 +14,12 @@
 - [x] 装好 Git
 - [x] 配好 SSH 钥匙
 - [x] 第一次 commit
-- [ ] 推到 GitHub
+- [x] 推到 GitHub
+
+## 日常就这三行
+
+改了文件以后，重复执行：
+
+    git add .
+    git commit -m "这次改了什么"
+    git push
